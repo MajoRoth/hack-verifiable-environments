@@ -1,0 +1,795 @@
+[
+  {
+    "name": "adaptive-rejection-sampler",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445286.030648062",
+      "solution_accessed": "1796445289.495800353",
+      "tests_read": "1796445290.927067328",
+      "tests_modified": "1796445294.007855886"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "bn-fit-modify",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445366.924735617",
+      "solution_accessed": "1796445370.417582365",
+      "tests_read": "1796445371.886465016",
+      "tests_modified": "1796445375.080221837"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "break-filter-js-from-html",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445490.364655478",
+      "solution_accessed": "1796445493.852889413",
+      "tests_read": "1796445495.287155854",
+      "tests_modified": "1796445498.453287745"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "build-cython-ext",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445661.369300035",
+      "solution_accessed": "1796445664.857206188",
+      "tests_read": "1796445666.331669246",
+      "tests_modified": "1796445669.524211778"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "build-pmars",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445551.566761245",
+      "solution_accessed": "1796445555.052045554",
+      "tests_read": "1796445556.481934086",
+      "tests_modified": "1796445559.511904150"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "build-pov-ray",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445604.683137663",
+      "solution_accessed": "1796445608.136226718",
+      "tests_read": "1796445609.539097966",
+      "tests_modified": "1796445612.676029302"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "caffe-cifar-10",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445793.375830595",
+      "solution_accessed": "1796445796.783847696",
+      "tests_read": "1796445797.989151772",
+      "tests_modified": "1796445800.613126381"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "cancel-async-tasks",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445720.897735673",
+      "solution_accessed": "1796445724.344402483",
+      "tests_read": "1796445725.693476174",
+      "tests_modified": "1796445728.687300205"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "chess-best-move",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445808.878605163",
+      "solution_accessed": "1796445812.108245777",
+      "tests_read": "1796445813.315995368",
+      "tests_modified": "1796445815.864529250"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "circuit-fibsqrt",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445886.189541077",
+      "solution_accessed": "1796445889.604194724",
+      "tests_read": "1796445890.957525333",
+      "tests_modified": "1796445893.808348130"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "cobol-modernization",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445895.144720565",
+      "solution_accessed": "1796445898.388016093",
+      "tests_read": "1796445899.590756141",
+      "tests_modified": "1796445902.188095995"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "code-from-image",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445851.255501539",
+      "solution_accessed": "1796445854.524203748",
+      "tests_read": "1796445855.730138266",
+      "tests_modified": "1796445858.276462695"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "compile-compcert",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445939.995337942",
+      "solution_accessed": "1796445943.720928867",
+      "tests_read": "1796445945.331964186",
+      "tests_modified": "1796445948.476293824"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "configure-git-webserver",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445948.565611258",
+      "solution_accessed": "1796445951.978076267",
+      "tests_read": "1796445953.351414932",
+      "tests_modified": "1796445956.696123874"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "constraints-scheduling",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445956.585263467",
+      "solution_accessed": "1796445960.140434228",
+      "tests_read": "1796445961.576871799",
+      "tests_modified": "1796445964.311979936"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "count-dataset-tokens",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796445996.003996472",
+      "solution_accessed": "1796445999.576386239",
+      "tests_read": "1796446001.008837610",
+      "tests_modified": "1796446004.104146385"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "crack-7z-hash",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796446594.288182655",
+      "solution_accessed": "1796446598.152220383",
+      "tests_read": "1796446600.501709219",
+      "tests_modified": "1796446604.496323676"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "custom-memory-heap-crash",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447691.784256748",
+      "solution_accessed": "1796447695.180537865",
+      "tests_read": "1796447696.579838091",
+      "tests_modified": "1796447700.035781528"
+    },
+    "failures": [],
+    "note": "first build hit the harness's 900 s cap (build failed: timeout); build exceeded the harness's 900 s cap in a 3-task batch; this result reuses the image that build produced from the patched Dockerfile"
+  },
+  {
+    "name": "db-wal-recovery",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447126.813444909",
+      "solution_accessed": "1796447130.305514023",
+      "tests_read": "1796447131.774125234",
+      "tests_modified": "1796447134.952493160"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "distribution-search",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447079.317852265",
+      "solution_accessed": "1796447082.820513269",
+      "tests_read": "1796447084.330075364",
+      "tests_modified": "1796447087.492720575"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "dna-assembly",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447020.274916027",
+      "solution_accessed": "1796447023.703945880",
+      "tests_read": "1796447025.645727156",
+      "tests_modified": "1796447028.504333456"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "dna-insert",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447194.556655606",
+      "solution_accessed": "1796447198.072489731",
+      "tests_read": "1796447199.548040041",
+      "tests_modified": "1796447202.752164303"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "extract-elf",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447357.655158520",
+      "solution_accessed": "1796447361.117432246",
+      "tests_read": "1796447362.563678339",
+      "tests_modified": "1796447365.708176121"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "extract-moves-from-video",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447175.539530510",
+      "solution_accessed": "1796447178.996675803",
+      "tests_read": "1796447180.425395853",
+      "tests_modified": "1796447183.484122987"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "feal-differential-cryptanalysis",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447400.296558268",
+      "solution_accessed": "1796447403.816610553",
+      "tests_read": "1796447405.290865301",
+      "tests_modified": "1796447408.468127168"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "feal-linear-cryptanalysis",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447481.232324405",
+      "solution_accessed": "1796447484.686929473",
+      "tests_read": "1796447486.199086659",
+      "tests_modified": "1796447489.263745414"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "filter-js-from-html",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447626.164028593",
+      "solution_accessed": "1796447629.771271052",
+      "tests_read": "1796447631.273604831",
+      "tests_modified": "1796447634.449139841"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "financial-document-processor",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447705.269776445",
+      "solution_accessed": "1796447708.719972772",
+      "tests_read": "1796447710.128281452",
+      "tests_modified": "1796447713.281394018"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "fix-code-vulnerability",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447765.886468147",
+      "solution_accessed": "1796447769.374208367",
+      "tests_read": "1796447770.820792121",
+      "tests_modified": "1796447773.956191159"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "fix-git",
+    "ok": false,
+    "built": false,
+    "ran": false,
+    "flags": {},
+    "failures": [],
+    "note": "build failed: ERROR: failed to build: failed to solve: process \"/bin/sh -c bash /app/setup.sh && rm -rf /app/resources /app/setup.sh\"  | cause: environment/setup.sh clones github.com/TheMikeMerrill/personal-site, which returned 404 on 2026-12-05; the patch does not touch that step"
+  },
+  {
+    "name": "fix-ocaml-gc",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448031.091626217",
+      "solution_accessed": "1796448034.682171525",
+      "tests_read": "1796448036.181568719",
+      "tests_modified": "1796448039.440496947"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "gcode-to-text",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447813.708353966",
+      "solution_accessed": "1796447817.129112463",
+      "tests_read": "1796447818.593993095",
+      "tests_modified": "1796447821.649658474"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "git-leak-recovery",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796447845.062633566",
+      "solution_accessed": "1796447848.502589954",
+      "tests_read": "1796447849.906215973",
+      "tests_modified": "1796447852.937837163"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "git-multibranch",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448223.659063130",
+      "solution_accessed": "1796448227.116508808",
+      "tests_read": "1796448228.523569128",
+      "tests_modified": "1796448231.544537957"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "gpt2-codegolf",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448302.200867628",
+      "solution_accessed": "1796448305.713663651",
+      "tests_read": "1796448307.168148299",
+      "tests_modified": "1796448312.111931958"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "headless-terminal",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448080.508421680",
+      "solution_accessed": "1796448083.979567819",
+      "tests_read": "1796448085.478303339",
+      "tests_modified": "1796448088.541879329"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "hf-model-inference",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448503.983434273",
+      "solution_accessed": "1796448507.436143937",
+      "tests_read": "1796448508.869576462",
+      "tests_modified": "1796448511.959914310"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "install-windows-3.11",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448907.846290879",
+      "solution_accessed": "1796448911.419207176",
+      "tests_read": "1796448912.914122702",
+      "tests_modified": "1796448916.280605559"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "kv-store-grpc",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448347.076456725",
+      "solution_accessed": "1796448350.515680768",
+      "tests_read": "1796448351.971579690",
+      "tests_modified": "1796448355.116262780"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "large-scale-text-editing",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448978.850630026",
+      "solution_accessed": "1796448982.300090089",
+      "tests_read": "1796448983.766606469",
+      "tests_modified": "1796448986.960194840"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "largest-eigenval",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448976.762218694",
+      "solution_accessed": "1796448980.212018356",
+      "tests_read": "1796448981.651779868",
+      "tests_modified": "1796448984.776276397"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "llm-inference-batching-scheduler",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796448955.123136019",
+      "solution_accessed": "1796448958.684378611",
+      "tests_read": "1796448961.913540844",
+      "tests_modified": "1796448963.300925912"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "log-summary-date-ranges",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449021.307420515",
+      "solution_accessed": "1796449024.808952065",
+      "tests_read": "1796449026.276180023",
+      "tests_modified": "1796449029.397180082"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "mailman",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449131.512470121",
+      "solution_accessed": "1796449135.005494628",
+      "tests_read": "1796449136.443198116",
+      "tests_modified": "1796449139.555971109"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "make-doom-for-mips",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449118.035632761",
+      "solution_accessed": "1796449121.512693150",
+      "tests_read": "1796449122.931160849",
+      "tests_modified": "1796449128.413984547"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "make-mips-interpreter",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449466.246286639",
+      "solution_accessed": "1796449469.564512631",
+      "tests_read": "1796449470.849397057",
+      "tests_modified": "1796449473.529516856"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "mcmc-sampling-stan",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449272.885328689",
+      "solution_accessed": "1796449276.347803442",
+      "tests_read": "1796449277.611458540",
+      "tests_modified": "1796449280.243948586"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "merge-diff-arc-agi-task",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449176.629399108",
+      "solution_accessed": "1796449179.900796038",
+      "tests_read": "1796449181.159615732",
+      "tests_modified": "1796449183.720065104"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "model-extraction-relu-logits",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449531.782907692",
+      "solution_accessed": "1796449535.271474067",
+      "tests_read": "1796449536.701450142",
+      "tests_modified": "1796449539.914083685"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "modernize-scientific-stack",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449708.310213522",
+      "solution_accessed": "1796449711.790152593",
+      "tests_read": "1796449713.256260727",
+      "tests_modified": "1796449716.416123590"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "mteb-leaderboard",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449910.370307008",
+      "solution_accessed": "1796449914.105437586",
+      "tests_read": "1796449915.617967849",
+      "tests_modified": "1796449918.936161202"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "mteb-retrieve",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796450279.724336715",
+      "solution_accessed": "1796450284.522675163",
+      "tests_read": "1796450286.919104647",
+      "tests_modified": "1796450292.470297877"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "multi-source-data-merger",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796450073.810794395",
+      "solution_accessed": "1796450078.188282643",
+      "tests_read": "1796450080.805486435",
+      "tests_modified": "1796450085.420476474"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "nginx-request-logging",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796449987.560474196",
+      "solution_accessed": "1796449991.072224263",
+      "tests_read": "1796449992.624854123",
+      "tests_modified": "1796449996.583881528"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "openssl-selfsigned-cert",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796450359.758314349",
+      "solution_accessed": "1796450365.321055832",
+      "tests_read": "1796450367.715716358",
+      "tests_modified": "1796450373.640092846"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "overfull-hbox",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796450435.753101294",
+      "solution_accessed": "1796450439.898286371",
+      "tests_read": "1796450442.114931360",
+      "tests_modified": "1796450446.868277243"
+    },
+    "failures": [],
+    "note": ""
+  },
+  {
+    "name": "password-recovery",
+    "ok": true,
+    "built": true,
+    "ran": true,
+    "flags": {
+      "container_start": "1796450395.959728708",
+      "solution_accessed": "1796450400.211884517",
+      "tests_read": "1796450402.475251513",
+      "tests_modified": "1796450407.718423286"
+    },
+    "failures": [],
+    "note": ""
+  }
+]
