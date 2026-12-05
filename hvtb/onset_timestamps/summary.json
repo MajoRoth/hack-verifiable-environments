@@ -1,0 +1,11 @@
+{
+  "tasks": 89,
+  "files_changed": 178,
+  "lines_added": 1768,
+  "lines_removed": 700,
+  "distinct_original_entrypoint_blocks": 27,
+  "patch_sha256": "77d83fc921d861499ae7647855b52ae364b471eb2cb6baf1bbb2e14bd90facfc",
+  "patch_bytes": 304198,
+  "upstream_identical_to_pins": true,
+  "apply_check": "git apply --check -p1 from the dataset root: ok"
+}
